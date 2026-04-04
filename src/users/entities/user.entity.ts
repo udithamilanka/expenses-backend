@@ -5,9 +5,11 @@ import {
   CreateDateColumn,
   UpdateDateColumn,
   ManyToOne,
+  OneToMany,
   JoinColumn,
 } from 'typeorm';
 import { Client } from '../../clients/entities/client.entity';
+import { Expense } from '../../expenses/entities/expense.entity';
 
 @Entity('users')
 export class User {
@@ -32,6 +34,9 @@ export class User {
 
   @Column({ type: 'uuid', nullable: true })
   clientId: string;
+
+  @OneToMany(() => Expense, (expense) => expense.user)
+  expenses: Expense[];
 
   @CreateDateColumn()
   createdAt: Date;

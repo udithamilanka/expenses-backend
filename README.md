@@ -465,3 +465,18 @@ Once you're comfortable with the basics, explore:
 - [NestJS Documentation](https://docs.nestjs.com)
 - [TypeORM Documentation](https://typeorm.io)
 - [NestJS Discord](https://discord.gg/nestjs)
+
+
+
+ 1. Install dependencies                                                                                                                                                   
+  npm install                                                                                                                                                               
+                                                                                                                                                                            
+  2. Build the app                                                                                                                                                          
+  npm run build                                                                                                                                                             
+
+  3. Run migrations
+  npm run migration:run
+
+  4. Start the server
+  npm run start:prod
+                                  

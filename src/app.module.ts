@@ -6,6 +6,7 @@ import { DatabaseModule } from './database/database.module';
 import { ClientsModule } from './clients/clients.module';
 import { UsersModule } from './users/users.module';
 import { AuthModule } from './auth';
+import { ExpensesModule } from './expenses/expenses.module';
 
 @Module({
   imports: [
@@ -15,6 +16,7 @@ import { AuthModule } from './auth';
     UsersModule,
     AuthModule.register(),
     AuthModule.forRoot(),
+    ExpensesModule,
   ],
   controllers: [AppController],
   providers: [AppService],
